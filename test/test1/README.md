@@ -1,0 +1,4 @@
+forge create --rpc-url http://localhost:9650/ext/bc/HekfYrK1fxgzkBSPj5XwBUNfxvZuMS7wLq7p7r6bQQJm6jA2M/rpc --private-key 0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80 src/GasOptimized.sol:GasOptimizedToggle
+
+
+0xabebE9a2D62Af9a89E86EB208b51321e748640C3

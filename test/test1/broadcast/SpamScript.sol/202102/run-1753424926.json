@@ -1,0 +1,52 @@
+{
+  "transactions": [
+    {
+      "hash": "0xd78806509ea69e6ce90bd33e1e99c994df2e6adac2182bd65dff58bea2ea85db",
+      "transactionType": "CREATE",
+      "contractName": "Spammer",
+      "contractAddress": "0xb209ed78beaa7d1b0ff4373b91e85a6a09772dd6",
+      "function": null,
+      "arguments": null,
+      "transaction": {
+        "from": "0x1cd0319241dd746817946efbf3ae51c7706470ca",
+        "gas": "0x2e1dd",
+        "value": "0x0",
+        "input": "0x6080604052348015600e575f5ffd5b506101aa8061001c5f395ff3fe608060405234801561000f575f5ffd5b506004361061003f575f3560e01c80635925a1c31461004357806361bc221a1461005f578063e141b4bf1461007d575b5f5ffd5b61005d60048036038101906100589190610121565b610087565b005b6100676100b5565b604051610074919061015b565b60405180910390f35b6100856100ba565b005b5f5f90505b818110156100b1575f5f8154809291906001019190505550808060010191505061008c565b5050565b5f5481565b5f5f90505b620f42408110156100e7575f5f815480929190600101919050555080806001019150506100bf565b50565b5f5ffd5b5f819050919050565b610100816100ee565b811461010a575f5ffd5b50565b5f8135905061011b816100f7565b92915050565b5f60208284031215610136576101356100ea565b5b5f6101438482850161010d565b91505092915050565b610155816100ee565b82525050565b5f60208201905061016e5f83018461014c565b9291505056fea2646970667358221220698563881d4c3f9e0e12cae27e6ba06c785992e93dd7839c97d1b00de0a707d464736f6c634300081e0033",
+        "nonce": "0x19",
+        "chainId": "0x31576"
+      },
+      "additionalContracts": [],
+      "isFixedGasLimit": false
+    },
+    {
+      "hash": null,
+      "transactionType": "CALL",
+      "contractName": "Spammer",
+      "contractAddress": "0xb209ed78beaa7d1b0ff4373b91e85a6a09772dd6",
+      "function": "spamBatch(uint256)",
+      "arguments": [
+        "100000"
+      ],
+      "transaction": {
+        "from": "0x1cd0319241dd746817946efbf3ae51c7706470ca",
+        "to": "0xb209ed78beaa7d1b0ff4373b91e85a6a09772dd6",
+        "gas": "0x28a5de2",
+        "value": "0x0",
+        "input": "0x5925a1c300000000000000000000000000000000000000000000000000000000000186a0",
+        "nonce": "0x1a",
+        "chainId": "0x31576"
+      },
+      "additionalContracts": [],
+      "isFixedGasLimit": false
+    }
+  ],
+  "receipts": [],
+  "libraries": [],
+  "pending": [
+    "0xd78806509ea69e6ce90bd33e1e99c994df2e6adac2182bd65dff58bea2ea85db"
+  ],
+  "returns": {},
+  "timestamp": 1753424926,
+  "chain": 202102,
+  "commit": null
+}

@@ -1,0 +1,14 @@
+🚀 Custom Wallet Connect Backend Started
+📡 HTTP API: http://0.0.0.0:3001
+🔌 WebSocket: ws://0.0.0.0:3001
+📊 Health Check: http://0.0.0.0:3001/health
+🏢 Environment: development
+
+🔗 API Endpoints:
+  POST /api/sessions     - Create session
+  GET  /api/sessions/:id - Get session
+  DELETE /api/sessions/:id - Delete session
+  GET  /api/wallets      - List wallets
+
+🔌 WebSocket URL: ws://localhost:3001?apiKey=your-api-key
+
